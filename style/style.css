@@ -1,11 +1,11 @@
 
     .profile-card, .about-section {
-      margin: 15px;   /* kasih jarak antar card */
+      margin: 15px;   
     }
 
     @media (min-width: 992px) {
       .profile-card {
-        margin-right: 25px;  /* jarak lebih lega di layar besar */
+        margin-right: 25px;  
       }
       .about-section {
         margin-left: 25px;
